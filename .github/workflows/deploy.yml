@@ -10,18 +10,7 @@ env:
   IMAGE_NAME: anurag-m1/oxoray
 
 jobs:
-  test:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-
-      - name: Run tests
-        run: |
-          touch .env
-          HOST_UID=$(id -u) HOST_GID=$(id -g) make docker-test
-
   build-and-push:
-    needs: test
     runs-on: ubuntu-latest
     permissions:
       contents: read

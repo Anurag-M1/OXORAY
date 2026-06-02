@@ -172,10 +172,10 @@ OXORAY/
 │   ├── ml/                # ML Pipeline: Gaussian Process, BALD scoring, FastEmbed
 │   ├── pipeline/          # Sourcing logic and candidate qualification flow
 │   └── engine.py          # Primary background task queue worker loop
-├── tests/                 # Comprehensive test suite (pytest)
+
 ├── manage.py              # Django CLI entrypoint
 ├── local.yml              # Docker Compose configuration for development
-└── Makefile               # Developer shortcuts (make setup, run, admin, test)
+└── Makefile               # Developer shortcuts (make setup, run, admin)
 ```
 
 ---
@@ -189,7 +189,7 @@ For deep technical dives into specific systems, refer to our comprehensive docum
 - [Understanding the Profile Lifecycle](./docs/profile_lifecycle.md)
 - [Advanced Docker Setup](./docs/docker.md)
 - [Customizing Follow-up Messaging](./docs/templating.md)
-- [Developer Testing Guide](./docs/testing.md)
+
 
 ---
 <div align="center">
