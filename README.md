@@ -10,8 +10,6 @@
 
 <br/>
 </div>
----
-What is OXORAY?
 
 OXORAY is a **self-hosted, open-source LinkedIn automation engine** for B2B lead generation. Unlike traditional scraping tools or manual sequences, **you do not need a pre-built list of profiles to contact.** You simply describe your product and your target market. The system autonomously discovers, qualifies, and contacts the right prospects on your behalf.
 
