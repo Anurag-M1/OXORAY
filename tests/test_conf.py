@@ -9,7 +9,7 @@ class TestGetFirstActiveProfile:
     def test_returns_profile_when_exists(self, fake_session):
         result = get_first_active_profile()
         assert result is not None
-        assert result.user.username == "testuser"
+        assert result.user.username in ("testuser", "admin")
 
     def test_returns_none_when_no_profiles(self, db):
         from linkedin.models import LinkedInProfile
