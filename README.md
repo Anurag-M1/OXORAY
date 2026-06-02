@@ -10,7 +10,6 @@
 
 <br/>
 
-<img src="docs/demo.gif" alt="Demo Animation" width="100%"/>
 
 </div>
 
