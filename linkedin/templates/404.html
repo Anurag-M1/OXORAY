@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Page not found - OXORAY</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        --bg: #0a0a0a;
+        --panel: rgba(255, 255, 255, 0.04);
+        --border: rgba(255, 255, 255, 0.11);
+        --text: #ffffff;
+        --muted: rgba(255, 255, 255, 0.62);
+        --faint: rgba(255, 255, 255, 0.42);
+        --violet: #8b5cf6;
+        --fuchsia: #d946ef;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        min-height: 100vh;
+        margin: 0;
+        position: relative;
+        background:
+          radial-gradient(circle at 20% 15%, rgba(139, 92, 246, 0.18), transparent 34rem),
+          radial-gradient(circle at 78% 80%, rgba(217, 70, 239, 0.12), transparent 30rem),
+          #0a0a0a;
+        color: var(--text);
+        font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      }
+
+      body::before {
+        content: "";
+        position: fixed;
+        inset: 0 0 auto;
+        height: 1px;
+        background: linear-gradient(90deg, transparent, rgba(139, 92, 246, 0.8), rgba(217, 70, 239, 0.8));
+      }
+
+      main {
+        width: min(920px, calc(100vw - 32px));
+        min-height: 100vh;
+        margin: 0 auto;
+        padding: 80px 24px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin-bottom: 32px;
+      }
+
+      .mark {
+        display: flex;
+        width: 44px;
+        height: 44px;
+        align-items: center;
+        justify-content: center;
+        border-radius: 12px;
+        background: linear-gradient(135deg, var(--violet), var(--fuchsia));
+        box-shadow: 0 18px 36px rgba(139, 92, 246, 0.2);
+        color: #fff;
+        font-weight: 800;
+      }
+
+      .brand strong {
+        display: block;
+        font-size: 16px;
+      }
+
+      .brand span {
+        display: block;
+        margin-top: 3px;
+        color: var(--faint);
+        font-size: 12px;
+      }
+
+      .eyebrow {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        margin: 0 0 28px;
+        padding: 9px 12px;
+        border: 1px solid var(--border);
+        border-radius: 8px;
+        color: var(--muted);
+        background: var(--panel);
+        backdrop-filter: blur(10px);
+        font-size: 14px;
+      }
+
+      .dot {
+        width: 8px;
+        height: 8px;
+        border-radius: 999px;
+        background: var(--violet);
+        box-shadow: 0 0 18px rgba(139, 92, 246, 0.75);
+      }
+
+      .code {
+        margin: 0 0 10px;
+        color: #c4b5fd;
+        font: 600 14px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      }
+
+      h1 {
+        max-width: 700px;
+        margin: 0;
+        font-size: clamp(38px, 7vw, 72px);
+        line-height: 0.98;
+        letter-spacing: 0;
+      }
+
+      p {
+        max-width: 640px;
+        margin: 24px 0 0;
+        color: var(--muted);
+        font-size: 17px;
+        line-height: 1.7;
+      }
+
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: 34px;
+      }
+
+      a {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 42px;
+        padding: 0 16px;
+        border: 1px solid var(--border);
+        border-radius: 8px;
+        color: var(--text);
+        text-decoration: none;
+        font-weight: 600;
+        transition: 160ms ease;
+      }
+
+      a.primary {
+        border-color: transparent;
+        background: linear-gradient(90deg, var(--violet), var(--fuchsia));
+      }
+
+      a:hover {
+        transform: translateY(-1px);
+        border-color: rgba(255, 255, 255, 0.25);
+        background: rgba(255, 255, 255, 0.07);
+      }
+
+      a.primary:hover {
+        background: linear-gradient(90deg, #a78bfa, #e879f9);
+      }
+
+      .ports {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 12px;
+        margin-top: 56px;
+      }
+
+      .port {
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        padding: 16px;
+        background: rgba(255, 255, 255, 0.035);
+      }
+
+      .port strong {
+        display: block;
+      }
+
+      .port span {
+        display: block;
+        margin-top: 5px;
+        color: var(--faint);
+        font: 13px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      }
+
+      @media (max-width: 640px) {
+        main {
+          padding: 30px 22px;
+        }
+
+        .ports {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="brand">
+        <div class="mark">OX</div>
+        <div>
+          <strong>Oxoray</strong>
+          <span>LinkedIn automation admin</span>
+        </div>
+      </div>
+      <div class="eyebrow"><span class="dot"></span> Route not found</div>
+      <p class="code">404</p>
+      <h1>This address is not part of the OXORAY Docker workspace.</h1>
+      <p>
+        The stack is running, but this URL does not map to an available page.
+        Use the main app on port 3000 or the engine stream on port 8000.
+      </p>
+      <div class="actions">
+        <a class="primary" href="http://localhost:3000/">Back to Dashboard</a>
+        <a href="http://localhost:3000/campaigns">Campaigns</a>
+        <a href="http://localhost:3000/settings">Settings</a>
+      </div>
+      <div class="ports" aria-label="Available Docker ports">
+        <div class="port">
+          <strong>Dashboard</strong>
+          <span>/</span>
+        </div>
+        <div class="port">
+          <strong>Campaigns</strong>
+          <span>/campaigns</span>
+        </div>
+        <div class="port">
+          <strong>Settings</strong>
+          <span>/settings</span>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,22 @@
+#!/bin/bash
+# compose/start
+
+set -o errexit
+set -o pipefail
+set -o nounset
+
+# Virtual display (always needed — Playwright launches headed mode)
+rm -f /tmp/.X99-lock
+Xvfb :99 -screen 0 1920x1080x24 &
+sleep 1
+export DISPLAY=:99
+
+# Engine Stream remote access (only for local use)
+if [ "${ENABLE_ENGINE:-false}" = "true" ]; then
+    x11vnc -display :99 -forever -shared -nopw &
+    /usr/bin/python3 /app/compose/linkedin/engine_stream.py &
+fi
+
+# Run the engine (migrate + onboard + task queue).
+# Forward any arguments, e.g. --onboard <file>.
+exec python manage.py runengine "$@"

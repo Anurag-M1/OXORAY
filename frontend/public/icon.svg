@@ -1,0 +1,10 @@
+<svg width="180" height="180" viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="180" height="180" rx="40" fill="url(#grad)" />
+  <text x="50%" y="56%" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="75" fill="white" dominant-baseline="middle" text-anchor="middle" letter-spacing="-2">OX</text>
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8B5CF6" />
+      <stop offset="100%" stop-color="#D946EF" />
+    </linearGradient>
+  </defs>
+</svg>

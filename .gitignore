@@ -1,0 +1,22 @@
+__pycache__/
+.DS_Store
+*.bak
+frontend/.next/
+frontend/node_modules/
+.idea/
+.venv/
+.pytest_cache/
+.vscode
+.dockerignore
+.env
+
+/linkedin_state.json
+/.coverage
+/venv/
+/linkedin/management/commands/export_model.py
+/data/*
+!/data/.gitkeep
+/media/
+.cache/
+tests/fixtures/pages/**/*.html
+OXORAY Demo.mov
