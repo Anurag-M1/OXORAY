@@ -9,8 +9,6 @@
 [![Open Issues](https://img.shields.io/github/issues/anurag-m1/OXORAY.svg?style=flat-square&logo=github)](https://github.com/anurag-m1/OXORAY/issues)
 
 <br/>
-
-
 </div>
 
 ---
