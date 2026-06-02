@@ -1,7 +1,3 @@
-<div align="center">
-
-![OXORAY Logo](docs/logo.png)
-
 # 🚀 OXORAY
 
 **Agentic OS for LinkedIn Automation & Lead Generation**
